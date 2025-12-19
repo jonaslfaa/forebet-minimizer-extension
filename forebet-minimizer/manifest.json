@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Forebet Helper",
+  "version": "1.0",
+  "description": "Extensão de testes",
+  "content_scripts": [
+    {
+      "matches": ["https://www.forebet.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
